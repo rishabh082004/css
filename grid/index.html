@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            background-color: aliceblue;
+
+        }
+
+        .container h1 {
+            text-align: center;
+            text-transform: uppercase;
+            padding-top: 20px;
+        }
+
+        .parent {
+
+            display: grid;
+            grid-template-rows: repeat(3, 83px);
+            grid-template-columns: repeat(3, auto);
+            column-gap: 30px;
+            row-gap: 10px;
+            gap: 20px 40px;
+            padding: 40px 190px;
+            row-gap: 20px;
+
+        }
+
+        .child1 {
+            background-color: brown;
+        }
+
+        .child2 {
+            background-color: yellow;
+        }
+
+        .child3 {
+            background-color: orange;
+        }
+
+        .child4 {
+            background-color: orchid;
+        }
+
+        .child5 {
+            background-color: yellowgreen;
+        }
+
+        .child6 {
+            background-color: rebeccapurple;
+        }
+
+        .child7 {
+            background-color: olive;
+        }
+
+        .child8 {
+            background-color: palevioletred;
+        }
+
+        .child9 {
+            background-color: powderblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Amenities</h1>
+        <div class="parent">
+
+            <div class="child1"></div>
+            <div class="child2"></div>
+            <div class="child3"></div>
+            <div class="child4"></div>
+            <div class="child5"></div>
+            <div class="child6"></div>
+            <div class="child7"></div>
+            <div class="child8"></div>
+            <div class="child9"></div>
+        </div>
+    </div>
+</body>
+
+</html>

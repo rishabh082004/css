@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent2 {
+            display: grid;
+            grid-template-columns: repeat(3, 300px);
+            grid-template-rows: repeat(2, 200px);
+            gap: 10px;
+            justify-content: center;
+            
+        }
+
+        .c {
+            background-color: aquamarine;
+            color: white;
+        }
+
+        .child10 {
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 2;
+            background-color: rebeccapurple;
+            grid-row-end: 3;
+        }
+
+        .child11 {
+            background-color: blue;
+        }
+
+        .child12 {
+            background-color: brown;
+        }
+
+        .child13 {
+            background-color: burlywood;
+            /* grid-column: start/end; */
+            grid-column: 2/3;
+            grid-row: 2/3;
+        }
+
+        .child14 {
+            background-color: orchid;
+            /* grid-area: r/c/r/c; */
+            grid-area: 2/1/3/2;
+
+        }
+
+        .child15 {
+            background-color: olivedrab;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent2">
+
+        <!-- <div class="child"></div> -->
+        <div class="child10 c">child10</div>
+        <div class="child11 c">child11</div>
+        <div class="child12 c">child12</div>
+        <div class="child13 c">child13</div>
+        <div class="child14 c">child14</div>
+        <div class="child15 c">child15</div>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3,200px);
+            grid-template-rows: repeat(2,150px);
+            justify-content: center;
+            gap: 10px;
+        }
+        .child{
+            background-color: aquamarine;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 2;
+            grid-row-end: 3;
+
+        }
+        .child1{
+            background-color: bisque;
+            grid-area: 2 / 1 / 2 / 2;
+
+        }
+        .child2{
+            background-color: chartreuse;
+        }
+        .child3{
+            background-color: yellowgreen;
+            grid-column: 3 / 4;
+            grid-row: 2 / 3;
+
+        }
+        .child4{
+            background-color: violet;
+        }
+        .child5{
+            background-color: tomato;
+        }
+            
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="child">Hello</div>
+        <div class="child1">Hello1</div>
+        <div class="child2">Hello2</div>
+        <div class="child3">Hello3</div>
+        <div class="child4">Hello4</div>
+        <div class="child5">Hello5</div>
+    </div>
+    
+</body>
+</html>

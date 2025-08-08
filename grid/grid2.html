@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+
+        .container {
+            background-image: url(/img/mountain3.jpg );
+            background-position: center;
+            background-size: cover;
+            color: red;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .video {
+            height: 200px;
+            transform: translate(0rem, 6rem);
+            box-shadow: 0 0 10px red;
+            border-radius: 10px;
+            overflow: hidden;
+
+        }
+
+        .video video {
+            height: 200px;
+        }
+
+         .parent{
+            margin-top:5px;
+            height: 500px;
+            gap: 30px;
+            display: flex;
+        }
+        .child{
+            border-radius: 4px;
+            box-shadow:0 0 10px rgba(0, 0, 0, 0.5) ;
+            border: 5px;
+            height: 368px;
+            width: 320px;
+        }
+        .child h4{
+            
+            font-family: system-ui;
+            margin: 8px;
+        }
+        .child h2{
+            font-family: cursive;
+            margin: 10px;
+        }
+        .child h5{
+            margin: 8px;
+        }
+        .child h3{
+            margin: 8px;
+        }
+    
+        img{
+            border-radius: 14px;
+            padding: 5px;
+            height: 190px;
+            width: 309px;
+        }
+        .tbl{
+            display: flex;
+            
+        }
+        .parent2{
+            display: grid;
+            grid-template-rows: repeat(3,83px);
+            grid-template-columns: repeat(3,auto);
+            row-gap: 10px;
+            column-gap: 10px;
+            
+        }
+        .child10{
+            background-color:red;
+
+        }
+        .child11{
+            background-color: blue;
+
+        }
+        .child12{
+            background-color: brown;
+        }
+        .child13{
+            background-color: yellowgreen;
+        }
+        .child14{
+            background-color: violet;
+        }
+        .child15{
+        background-color: tomato;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <h1>Watch our video tour</h1>
+        <div class="video">
+            <video src="/img/vid.mp4" autoplay muted loop controls></video>
+        </div>
+  </div>
+    <div class="container2">
+    <h1 style="margin-top: 86px;">Trending</h1>
+    <div class="parent">
+        <div class="child">
+        <img src="/img/mountain1.jpg" alt="">
+        <h2>Mountain Hiking Tour</h2>
+        <h4>Hiking Our | Stoke On Trent</h4>
+        <h5>from</h5>
+        <h3>957</h3>
+        <h5>price may varies</h5>
+        </div>
+        <div class="child">
+        <img src="/img/Mountain2.jpg" alt="">
+        <h2>Mountain Hiking Tour</h2>
+         <h4>Hiking Our | Stoke On Trent</h4>
+         <h5>from</h5>
+         <h3>957</h3>
+        <h5>price may varies</h5>
+        </div>
+        <div class="child">
+        <img src="/img/mountain3.jpg" alt="">
+        <h2>Mountain Hiking Tour</h2>
+        <h4>Hiking Our | Stoke On Trent</h4>
+        <h5>from</h5>
+        <h3>957</h3>
+        <h5>price may varies</h5>
+        </div>
+    </div>    
+    </div>
+<div class="parent2">
+
+    <!-- <div class="child"></div> -->
+        <div class="child10"></div>
+        <div class="child11"></div>
+        <div class="child12"></div>
+        <div class="child13"></div>
+        <div class="child14"></div>
+        <div class="child15"></div>
+</div>
+<div table="tbl"> 
+<table border=1>
+
+<tr>
+	<th>Country</th>
+	<th>Film title</th>
+	<th>Released</th>
+	<th>Votes</th>
+</tr>
+<tr>
+	<td rowspan=3>USA</td>
+	<td>The Shawshank Redemption</td>
+	<td>1994</td>
+	<td>67879</td>
+</tr>
+<tr>
+	<td>The Godfather</td>
+	<td>1972</td>
+	<td>51149</td>
+</tr>
+<tr>
+	<td>The Godfather:Part 2</td>
+	<td>1974</td>
+	<td>3193</td>
+</tr>
+<tr>
+	<th colspan=6>Highest Rating</th>
+</tr>
+<tr>
+	<td rowspan=2>Italy</td>
+	<td>The Good,the Bad and the Ugly</td>
+	<td>1966</td>
+	<td>2130</td>
+</tr>
+<tr>
+	<td>The Star Maker</td>
+	<td>1995</td>
+	<td>1645</td>
+</tr>
+<tr>
+	<th colspan=6>Highest Ranting</th>
+</tr>
+</table> 
+ </div>
+	
+
+
+</body>
+
+</html>
